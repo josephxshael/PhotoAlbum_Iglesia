@@ -1,3 +1,38 @@
+Photo Album Web Application (Laravel)
+
+Program: BSIT 
+Activity Tittle: LAB. Activity  - Photo Album
+Name: Joseph Iglesia
+
+---
+
+📸 Description
+This Laravel project displays a digital photo album with 100 images divided into 5 categories:
+
+| Page | Category | Images |
+|------|-----------|---------|
+| 1 | Nature Gallery | 20 |
+| 2 | Architecture Gallery | 20 |
+| 3 | Animal Gallery | 20 |
+| 4 | Events Gallery | 20 |
+| 5 | Sports Gallery | 20 |
+
+<img width="1920" height="1080" alt="Screenshot 2025-11-20 210958" src="https://github.com/user-attachments/assets/10a37210-0171-471a-a2e3-2ddb8f857727" />
+<img width="1920" height="1080" alt="Screenshot 2025-11-20 211007" src="https://github.com/user-attachments/assets/05256b2e-e369-4bb8-9263-eb32e51aeac9" />
+<img width="1920" height="1080" alt="Screenshot 2025-11-20 211014" src="https://github.com/user-attachments/assets/06db52de-e617-44be-ac3d-1f98e859d983" />
+<img width="1920" height="1080" alt="Screenshot 2025-11-20 211023" src="https://github.com/user-attachments/assets/fd1c6c6b-ee8d-441c-8bf0-914e3c5a372d" />
+<img width="1920" height="1080" alt="Screenshot 2025-11-20 211033" src="https://github.com/user-attachments/assets/13bf651d-1cf9-4ce2-9b6c-884cd8d14ab8" />
+<img width="1920" height="1080" alt="Screenshot 2025-11-20 211048" src="https://github.com/user-attachments/assets/672002e5-3600-4413-bdd4-89031676dce2" />
+
+
+
+
+
+
+
+
+
+
 <p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
 
 <p align="center">
